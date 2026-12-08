@@ -1,7 +1,6 @@
 # CLAUDE.md
 
-**Always respond to the user in Brazilian Portuguese (pt-BR)**, regardless of the language of the conversation, an issue/PR or any file being discussed.
-Everything written into the repository (code, comments, commits, docs) stays in English, except the site's own translated content.
+Repository content is in English, except the site's own translated content (`site/i18n/**`, the language pages).
 
 ## What this repo is
 
@@ -108,5 +107,4 @@ Head template (pt-BR root page shown; for `site/en/index.html` use `lang="en"`, 
 - Design follows the org logo: petrol `#12414A` and cream `#F1EBDD` (see the logo files in the org assets). Keep contrast accessible and the layout free of horizontal scroll from 360 px up.
 - No build step, no framework, no new dependencies.
 - Always test through a static server (e.g. `npx serve site` or `python -m http.server` inside `site/`), never `file://`: the page loads `ui.json` and `data.js` with `fetch` / `import()`.
-- Commits are in English, Conventional Commits style (`feat:`, `fix:`, `refactor:` ...), on branch `main`.
-- Never add AI-attribution trailers (`Co-Authored-By`, `Claude-Session`, "Generated with ...") to commits or PR descriptions.
+- Conventional Commits (`feat:`, `fix:`, `refactor:` ...), on branch `main`.
